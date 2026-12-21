@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  lightweight-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile source and tests
+        run: python -m compileall -q huanxin-ai/huanxin huanxin-ai/tests
+      - name: Validate pyproject
+        run: python -c "import tomllib; tomllib.load(open('huanxin-ai/pyproject.toml','rb')); print('pyproject OK')"
