@@ -61,6 +61,12 @@ huanxin evolve              # 手动触发一轮进化
 | [`05-积分中转站设计.md`](05-积分中转站设计.md) | 积分中转站设计 |
 | [`06-GitHub同步.md`](06-GitHub同步.md) | 同步操作手册与安全红线 |
 
+## 参与贡献
+
+- 提 Issue / PR 前先读 [`CONTRIBUTING.md`](CONTRIBUTING.md)（开发环境、mock 验证与治理红线）
+- 发现安全问题按 [`SECURITY.md`](SECURITY.md) 私下报告，不要先开公开 Issue 贴漏洞细节
+- 社区互动遵守 [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
+
 ## 安全红线
 
 - **绝不提交** `.env`（含真实 API Key）、`*.db`（业务数据）、缓存/构建产物。
