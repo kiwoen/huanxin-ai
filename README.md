@@ -72,6 +72,10 @@ huanxin evolve              # 手动触发一轮进化
 - **绝不提交** `.env`（含真实 API Key）、`*.db`（业务数据）、缓存/构建产物。
 - 对外暴露服务前务必设置 `HUANXIN_API_TOKEN` 并关闭公开注册（`HUANXIN_OPEN_REGISTRATION=0`）。
 
+## 许可证
+
+本项目以 [MIT License](LICENSE) 开源。
+
 ## 关于本仓库
 
 本仓库同时是 GitHub `kiwoen/huanxin-ai` 的本地知识库镜像，用 Obsidian 管理：根目录为项目笔记，`huanxin-ai/` 为源码工作树。同步方式见 [`06-GitHub同步.md`](06-GitHub同步.md)。
