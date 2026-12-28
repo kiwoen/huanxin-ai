@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题报告
+    url: https://github.com/kiwoen/huanxin-ai/blob/master/SECURITY.md
+    about: 发现安全问题请按 SECURITY.md 私下报告，不要开公开 Issue 贴漏洞细节
