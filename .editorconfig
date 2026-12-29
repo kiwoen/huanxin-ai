@@ -1,0 +1,26 @@
+# EditorConfig: 与 pyproject.toml 的 ruff/black 约定对齐（line-length 120、4 空格），
+# 让贡献者编辑器默认就产出一致格式，减少格式噪音 diff。见 https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 120
+
+[*.{yml,yaml,json}]
+indent_style = space
+indent_size = 2
+
+[*.toml]
+indent_style = space
+indent_size = 4
+
+# Markdown 行尾双空格是换行语义，不自动清除
+[*.md]
+trim_trailing_whitespace = false
