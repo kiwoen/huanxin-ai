@@ -41,3 +41,9 @@ huanxin-absorb-*/
 
 # 旧损坏 git 残留
 .git.broken/
+
+# 虚拟环境与工具缓存（ruff/mypy 为 dev 依赖，见 huanxin-ai/pyproject.toml）
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
