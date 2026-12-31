@@ -1,0 +1,35 @@
+# Dependabot：每周检查 Python 依赖与 GitHub Actions 版本更新。
+# minor/patch 分组为单个 PR 降低噪音；major 单独开 PR 逐个审查。
+# 安全更新由 GitHub 单独触发，不受此文件频率限制。
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/huanxin-ai"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      python-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 2
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      actions-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
