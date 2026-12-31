@@ -8,6 +8,6 @@ peft>=0.12.0
 datasets>=2.20.0
 accelerate>=0.32.0
 # 可选：4bit/8bit 量化加载（显存紧张时开启 quantization）
-bitsandbytes>=0.43.0
+bitsandbytes>=0.51.0
 # 可选但推荐：更快的注意力与分词后端
 # flash-attn>=2.5.0
