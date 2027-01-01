@@ -1,0 +1,20 @@
+# 根目录行尾规则（与 huanxin-ai/.gitattributes 对齐；子目录规则只覆盖子目录内，
+# 根目录 tools/ 与 .github/ 此前无覆盖）。
+# 强制 shell 脚本与 CI 配置使用 LF，否则从 Windows 提交的 .sh 带 CRLF，
+# 在 Linux 上报 "bad interpreter: /usr/bin/env bash^M" 无法执行。
+*.sh        text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+Dockerfile  text eol=lf
+.env.example text eol=lf
+
+# Windows 脚本检出为 CRLF
+*.bat       text eol=crlf
+*.ps1       text eol=crlf
+
+# 二进制/数据文件不做行尾转换
+*.png       binary
+*.jpg       binary
+*.ico       binary
+*.gz        binary
+*.zip       binary
